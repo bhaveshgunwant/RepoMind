@@ -1,0 +1,16 @@
+{
+  "name": "repomind",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RepoMind: AI-Powered Repository Intelligence, Interactive Codebase Q&A, Documentation Generation and Context Management System",
+  "scripts": {
+    "dev": "concurrently -n \"API,WEB\" -c \"cyan,magenta\" \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
