@@ -9,7 +9,6 @@ import { QAChatPanel } from './components/QAChatPanel.jsx';
 import { DocsPanel } from './components/DocsPanel.jsx';
 
 export default function App() {
-  const [dbMode, setDbMode] = useState('local-json-fallback');
   const [branches, setBranches] = useState([]);
   const [selectedBranch, setSelectedBranch] = useState('');
   const [history, setHistory] = useState([]);
@@ -28,7 +27,6 @@ export default function App() {
   const [error, setError] = useState('');
 
   useEffect(() => {
-    api.health().then((d) => setDbMode(d.database)).catch(() => {});
     refreshHistory();
   }, []);
 
@@ -140,7 +138,7 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <Header dbMode={dbMode} />
+      <Header />
 
       <main className="main-container">
         <RepoInputBar

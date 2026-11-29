@@ -1,6 +1,6 @@
-import { BrainCircuit, Database, Github } from 'lucide-react';
+import { BrainCircuit, Github } from 'lucide-react';
 
-export function Header({ dbMode }) {
+export function Header() {
   return (
     <header className="header">
       <div className="header-brand">
@@ -14,10 +14,6 @@ export function Header({ dbMode }) {
       </div>
 
       <div className="header-badges">
-        <span className="badge badge-muted">
-          <Database size={13} />
-          {dbMode === 'mongodb' ? 'MongoDB Connected' : 'Local Store Active'}
-        </span>
         <a
           className="badge badge-link"
           href="https://github.com"
